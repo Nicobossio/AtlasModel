@@ -1,0 +1,3 @@
+##Aca iran todas las dependencias del proyecto
+
+opencv-python

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Videos originales
+input/videos/
+
+# Videos y archivos pesados
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.m4v
+*.webm
+
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Datos temporales
+data/
+
+# Miniaturas y caché
+thumbnails/
+cache/
+
+# Variables privadas
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
